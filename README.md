@@ -1,5 +1,5 @@
 # Jason Souter
-An aspiring Electrical Engineer focused on electronics and embedded hardware, with strong interests in RF/Microwaves, Optics & Photonics, and Acoustics.
+Undergraduate student transitioning into Electrical Engineering. Currently learning electronics including PCB & circuit design, circuit analysis, programming, and debugging/testing. Built experience assembling circuits, reading schematics, and using test equipment, including oscilloscopes, function generators, digital multimeters, and power supplies.
 
 ---
 ### Core Focus Areas
