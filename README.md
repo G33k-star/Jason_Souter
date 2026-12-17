@@ -3,17 +3,17 @@ An aspiring Electrical Engineer focused on electronics and embedded hardware, wi
 
 ---
 ### Core Focus Areas
-* Electronics: Circuit Design, Circuit Analysis, Signal Acquisition, Testing Instrumentation
-* Embedded Systems: Hardware-software Integration & Firmware, Embedded Programming, Real-Time Computing
+* **Electronics**: Circuit Design, Circuit Analysis, Signal Acquisition, Testing Instrumentation
+* **Embedded Systems**: Hardware-software Integration & Firmware, Embedded Programming, Real-Time Computing
 
 ---
 ### Technical Skills & Tools
-* Programming: C,C++,Python
-* Embedded & Digital Systems: Embedded Programming, Digital Logic, VHDL, FPGA Development, Microcontroller Systems
-* Hardware & Electronics: Circuit Analysis, Electronic Testing, PCB Design, Hardware Integration, Sensor Interfacing
-* Engineering Software: Xilinx Vivado, Microchip Libero SoC, KiCad, MATLAB, VS Code
-* Development Tools: Linux (Ubuntu), Git/GitHub, PlatformIO, Jupyter Notebook
-* Test & Measurement: Oscilloscope Measurements, Waveform Analysis, Functional Verification, System Debugging
+* **Programming**: C,C++,Python
+* **Embedded & Digital Systems**: Embedded Programming, Digital Logic, VHDL, FPGA Development, Microcontroller Systems
+* **Hardware & Electronics**: Circuit Analysis, Electronic Testing, PCB Design, Hardware Integration, Sensor Interfacing
+* **Engineering Software**: Xilinx Vivado, Microchip Libero SoC, KiCad, MATLAB, VS Code
+* **Development Tools**: Linux (Ubuntu), Git/GitHub, PlatformIO, Jupyter Notebook
+* **Test & Measurement**: Oscilloscope Measurements, Waveform Analysis, Functional Verification, System Debugging
 
 ---
 ## Links
